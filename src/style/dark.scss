@@ -1,0 +1,496 @@
+.app.dark {
+  background-color: #1a1a1a;
+  color: #b0b0b0;
+
+  // Charts
+  .chartGrid {
+    stroke: rgba(200, 200, 200, 0.15);
+  }
+
+  // Tables
+  .table {
+    background-color: #111;
+    
+    .tableCell, .table {
+      color: #888;
+    }
+  }
+
+  // Navbar
+  .navbar {
+    color: #bbb;
+    border-color: #333;
+    background: linear-gradient(135deg, #222 0%, #1a1a1a 100%);
+
+    .search {
+      border-color: #555;
+      cursor: pointer;
+      
+      &:hover {
+        border-color: #777;
+      }
+    }
+    
+    input {
+      color: #fff;
+      background-color: #222;
+      &::placeholder {
+        color: #666;
+      }
+    }
+  }
+
+  // Sidebar
+  .sidebar {
+    background: linear-gradient(180deg, #111 0%, #0f0f0f 100%);
+    border-right-color: #333;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.5);
+
+    .top {
+      .logo {
+        color: #ccc;
+      }
+    }
+    
+    hr {
+      border-color: #333;
+      opacity: 0.5;
+    }
+    
+    ul {
+      li {
+        &:hover {
+          background-color: #333;
+          border-radius: 8px;
+        }
+        
+        &.active {
+          background-color: #4CAF50;
+          color: white;
+        }
+        
+        .icon {
+          color: #bbb;
+        }
+      }
+    }
+    
+    // Sidebar compatibility for delivery
+    .live-map,
+    .tracking-panel {
+      background: #0f0f0f !important;
+      border-color: #333 !important;
+    }
+  }
+
+  // Datatable
+  .datatable {
+    .dataGrid {
+      background-color: #111 !important;
+      color: #ccc !important;
+      border: none !important;
+
+      .viewButton, 
+      .deleteButton, 
+      .cellWithStatus {
+        color: #bbb !important;
+        border: none !important;
+      }
+      
+      .MuiDataGrid-columnHeaders {
+        background-color: #222 !important;
+        border-bottom: 1px solid #333 !important;
+      }
+      
+      .MuiDataGrid-row:hover {
+        background-color: #333 !important;
+      }
+    }
+  }
+
+  // Forms & Inputs (Global)
+  input, textarea, select {
+    background-color: #222 !important;
+    color: #fff !important;
+    border-color: #444 !important;
+    
+    &:focus {
+      border-color: #60a5fa !important;
+      box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2) !important;
+    }
+    
+    &::placeholder {
+      color: #666 !important;
+    }
+  }
+
+  // Buttons (Global)
+  button {
+    &.primary, &.btn-primary {
+      background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%) !important;
+      color: white !important;
+      
+      &:hover {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+      }
+    }
+    
+    &.secondary, &.btn-secondary {
+      background: #333 !important;
+      color: #ccc !important;
+      border-color: #555 !important;
+    }
+    
+    &.success, &.btn-success {
+      background: linear-gradient(135deg, #4ade80 0%, #10b981 100%) !important;
+      color: white !important;
+      
+      &:hover {
+        background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+      }
+    }
+    
+    &:hover:not(:disabled) {
+      transform: translateY(-1px) !important;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
+    }
+  }
+
+  // DELIVERY PAGE
+  .delivery {
+    background: #1a1a1a !important;
+
+    .delivery-header {
+      background: linear-gradient(135deg, #222 0%, #1a1a1a 100%);
+      border-bottom: 1px solid #333;
+      
+      .status-badge {
+        background: #333 !important;
+        color: #bbb !important;
+        
+        &.status-out_for_delivery { background: #ff9800 !important; color: #fff !important; }
+        &.status-delivered { background: #4CAF50 !important; color: #fff !important; }
+      }
+    }
+    
+    .delivery-card {
+      background: #111 !important;
+      border: 1px solid #333 !important;
+      
+      .status-indicator {
+        color: #bbb !important;
+        &.status-out_for_delivery { color: #ff9800 !important; }
+      }
+      
+      .contact-button {
+        background: #222 !important;
+        border-color: #444 !important;
+        color: #ccc !important;
+      }
+    }
+    
+    .action-button {
+      &.primary { background: #4CAF50 !important; }
+      &.secondary { background: #333 !important; }
+      &.warning { background: #ff9800 !important; }
+    }
+    
+    .live-map, .tracking-panel {
+      background: #111 !important;
+      border: 1px solid #333 !important;
+    }
+  }
+
+  // NOTIFICATIONS PAGE
+  .notifications-page {
+    background: linear-gradient(135deg, #1a1a1a 0%, #111 100%) !important;
+
+    .notifications-content {
+      background: rgba(17, 17, 17, 0.95) !important;
+      backdrop-filter: blur(20px);
+      
+      .notifications-header {
+        h1 {
+          color: #fff !important;
+          text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        
+        .clear-all {
+          background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+        }
+      }
+      
+      .filter-btn {
+        background: #222 !important;
+        color: #bbb !important;
+        border-color: #444 !important;
+        
+        &.active {
+          background: #4CAF50 !important;
+          color: white !important;
+        }
+      }
+      
+      .notification-item {
+        background: #111 !important;
+        border-color: #333 !important;
+        
+        &.unread {
+          border-left-color: #4CAF50 !important;
+          background: linear-gradient(135deg, #1a4a1a 0%, #111 100%) !important;
+        }
+        
+        .notification-icon {
+          background: #222 !important;
+        }
+        
+        .notification-type {
+          color: #bbb !important;
+          
+          &.type-delivery { color: #93c5fd !important; }
+          &.type-orders { color: #f59e0b !important; }
+        }
+      }
+    }
+  }
+
+  // LOGOUT PAGE
+  .logout-page {
+    background: black;
+    .logout-content {
+      .logout-prompt,
+      .logout-confirm {
+        background: rgba(17, 17, 17, 0.98) !important;
+        border: 1px solid #333 !important;
+        backdrop-filter: blur(20px);
+        
+        h2, h3 {
+          color: #fff !important;
+        }
+        
+        p {
+          color: #bbb !important;
+        }
+      }
+      
+      .btn-primary {
+        background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%) !important;
+      }
+      
+      .btn-secondary {
+        background: #333 !important;
+        border-color: #555 !important;
+        color: #ccc !important;
+      }
+      
+      .logout-footer {
+        border-color: #444 !important;
+        color: #bbb !important;
+      }
+      .logout-loading {
+        background-color: black;
+      } 
+    }
+  }
+  //STATS PAGE 
+  .hero-header {
+    background-color: black;
+  }
+  .hero-header h1 {
+    background-color: gray;
+  }
+  .stat-card,
+  .chart-card,
+  .activity-card {
+    background-color: black;
+  }
+  .stats-page::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: black;
+    pointer-events: none;
+  }
+
+  // 🔥 ORDERS PAGE - COMPLETE DARK THEME
+  .orders {
+    background: linear-gradient(135deg, #1a1a1a 0%, #111 100%) !important;
+  }
+
+  .orders-section {
+    background: #0f0f0f !important;
+    color: #ccc !important;
+    border: 1px solid #333 !important;
+  }
+
+  .section-header {
+    .section-title {
+      color: #fff !important;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+  }
+
+  .stats-grid {
+    .stats-card {
+      background: linear-gradient(135deg, #222 0%, #1a1a1a 100%) !important;
+      border: 1px solid #333 !important;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4) !important;
+      
+      &:hover {
+        background: linear-gradient(135deg, #333 0%, #222 100%) !important;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.5) !important;
+        transform: translateY(-6px) !important;
+      }
+      
+      .stats-number {
+        color: #60a5fa !important;
+      }
+      
+      .stats-label {
+        color: #94a3b8 !important;
+      }
+      
+      .stats-change {
+        &.positive { color: #4ade80 !important; }
+      }
+    }
+  }
+
+  .filters {
+    background: linear-gradient(135deg, #222 0%, #1a1a1a 100%) !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4) !important;
+  }
+
+  .orders-table {
+    background: linear-gradient(135deg, #222 0%, #1a1a1a 100%) !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4) !important;
+  }
+
+  .table-header {
+    background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%) !important;
+    color: #e0e7ff !important;
+  }
+
+  .orders-table table {
+    th {
+      background: #1a1a1a !important;
+      color: #ccc !important;
+      border-bottom-color: #333 !important;
+    }
+    
+    td {
+      border-bottom-color: #222 !important;
+      color: #bbb !important;
+    }
+    
+    tr:hover {
+      background: #2a2a2a !important;
+    }
+  }
+
+  .order-id {
+    color: #e2e8f0 !important;
+  }
+
+  .customer-name {
+    color: #cbd5e1 !important;
+  }
+
+  .amount {
+    color: #4ade80 !important;
+  }
+
+  .status {
+    font-weight: 600 !important;
+    
+    &.pending { 
+      background: #3f6212 !important; 
+      color: #bef264 !important; 
+    }
+    &.processing { 
+      background: #1e40af !important; 
+      color: #93c5fd !important; 
+    }
+    &.shipped { 
+      background: #7c2d12 !important; 
+      color: #f59e0b !important; 
+    }
+    &.delivered { 
+      background: #166534 !important; 
+      color: #4ade80 !important; 
+    }
+    &.cancelled { 
+      background: #991b1b !important; 
+      color: #fca5a5 !important; 
+    }
+  }
+
+  .action-btn {
+    &.view-btn {
+      background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%) !important;
+      
+      &:hover {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+      }
+    }
+    
+    &.delete-btn {
+      background: linear-gradient(135deg, #f87171 0%, #ef4444 100%) !important;
+      
+      &:hover {
+        background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+      }
+    }
+  }
+
+  // Loading States
+  .delivery-phone {
+    background: white;
+  }
+  .delivery-loading,
+  .notifications-loading,
+  .logout-loading,
+  .orders-loading {
+    background: linear-gradient(135deg, #1a1a1a 0%, #111 100%) !important;
+    color: #ccc !important;
+  }
+
+  // Status Badges & Indicators (Global)
+  .status-badge,
+  .status-indicator {
+    background: #333 !important;
+    color: #bbb !important;
+    
+    &.status-pending { background: #666 !important; }
+    &.status-out_for_delivery { background: #ff9800 !important; color: #fff !important; }
+    &.status-delivered { background: #4CAF50 !important; color: #fff !important; }
+  }
+
+  // Scrollbars
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #1a1a1a;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+
+  // Responsive Dark Mode
+  @media (max-width: 768px) {
+    .orders-section {
+      padding: 1rem !important;
+    }
+  }
+}
+

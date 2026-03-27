@@ -1,0 +1,225 @@
+.stats {
+  display: flex;
+}
+
+.stats-page {
+  flex: 6;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.stats-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, .3) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(255, 119, 198, .3) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-header {
+  background: rgba(255, 255, 255, .95);
+  backdrop-filter: blur(30px);
+  padding: 2rem 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, .3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .1);
+  position: relative;
+  z-index: 1;
+}
+
+.hero-header h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: black;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-controls {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.stats-grid,
+.charts-row,
+.activity-row {
+  padding: 2rem 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.charts-row,
+.activity-row {
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+
+.stat-card,
+.chart-card,
+.activity-card {
+  background: rgba(255, 255, 255, .95);
+  backdrop-filter: blur(30px);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, .15), 0 0 0 1px rgba(255, 255, 255, .3);
+  transition: all .4s;
+  position: relative;
+}
+
+.stat-card::before,
+.chart-card::before,
+.activity-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+.stat-card:hover,
+.chart-card:hover,
+.activity-card:hover {
+  transform: translateY(-8px);
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.stat-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .2);
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  color: #64748b;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.stat-change {
+  font-weight: 800;
+  padding: .5rem 1rem;
+  border-radius: 20px;
+}
+
+.positive {
+  background: rgba(16, 185, 129, .2);
+  color: #10b981;
+}
+
+.negative {
+  background: rgba(239, 68, 68, .2);
+  color: #ef4444;
+}
+
+.btn {
+  padding: .75rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .3s;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .15);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(102, 126, 234, .4);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, .9);
+  color: #1e293b;
+  border: 2px solid rgba(255, 255, 255, .5);
+}
+
+.activity-item,
+.product-item {
+  padding: 1.2rem;
+  background: rgba(248, 250, 252, .7);
+  border-radius: 16px;
+  transition: all .3s;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.activity-item:hover,
+.product-item:hover {
+  background: rgba(248, 250, 252, .9);
+  transform: translateX(4px);
+}
+
+.product-rank {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .stats-grid,
+  .charts-row,
+  .activity-row {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid,
+  .charts-row,
+  .activity-row {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+  
+  .hero-header {
+    padding: 1.5rem;
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+  }
+}
